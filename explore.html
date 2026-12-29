@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore Attractions | Discover Mysuru</title>
+  <meta name="description" content="Search, filter, sort and bookmark 15 curated Mysuru attractions—from royal palaces and temples to lakes, gardens and museums.">
+  <meta property="og:title" content="Explore Attractions | Discover Mysuru">
+  <meta property="og:description" content="Filter Mysuru landmarks by category, visit duration or saved favourites.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/mysore-palace.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header data-site-header></header>
+  <div data-search></div>
+
+  <main id="main-content">
+    <header class="page-header">
+      <div class="container">
+        <span class="eyebrow">Curated directory</span>
+        <h1>Explore Mysuru</h1>
+        <p>Filter royal landmarks, sacred sites, peaceful lakes, gardens and family attractions to build your visit.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="filters" role="search" aria-label="Filter attractions">
+          <div class="field">
+            <label for="search-input">Search</label>
+            <input id="search-input" type="search" placeholder="Name, category or neighbourhood">
+          </div>
+          <div class="field">
+            <label for="category-filter">Category</label>
+            <select id="category-filter">
+              <option value="">All categories</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="duration-filter">Visit duration</label>
+            <select id="duration-filter">
+              <option value="">Any duration</option>
+              <option value="short">Under 90 minutes</option>
+              <option value="medium">90 to 150 minutes</option>
+              <option value="long">Over 150 minutes</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="sort-select">Sort by</label>
+            <select id="sort-select">
+              <option value="name">Name (A–Z)</option>
+              <option value="duration">Shortest visit</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="active-banner" id="favourites-banner" role="status" hidden>
+          <span><strong>Showing saved favourites only.</strong> Places you bookmark appear here in this browser.</span>
+          <button class="btn btn-sm btn-outline" id="banner-show-all" type="button">Show all places</button>
+        </div>
+
+        <div class="filter-bar-meta">
+          <span id="results-count" class="eyebrow" aria-live="polite"></span>
+          <div class="filter-chips">
+            <button class="chip-toggle" id="favourites-toggle" type="button" aria-pressed="false">
+              <svg class="icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              Saved only
+            </button>
+            <button class="btn btn-sm btn-outline" id="clear-filters" type="button">
+              <svg class="icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+              Clear filters
+            </button>
+          </div>
+        </div>
+
+        <div class="card-grid" id="explore-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/explore.js"></script>
+</body>
+</html>

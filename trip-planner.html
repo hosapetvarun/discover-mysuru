@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trip Planner | Discover Mysuru</title>
+  <meta name="description" content="Build, reorder, group by day and print your personalised Mysuru sightseeing itinerary saved right in your browser.">
+  <meta property="og:title" content="Trip Planner | Discover Mysuru">
+  <meta property="og:description" content="Plan a one-day, two-day or weekend Mysuru itinerary with time estimates and directions.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/brindavan-gardens.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header data-site-header></header>
+  <div data-search></div>
+
+  <main id="main-content">
+    <header class="page-header">
+      <div class="container">
+        <span class="eyebrow">Plan your visit</span>
+        <h1>Shape your Mysuru journey</h1>
+        <p>Choose landmarks, group stops across days, estimate total sightseeing time and save everything locally in your browser.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="planner-layout">
+          <section aria-label="Your itinerary">
+            <div class="planner-options">
+              <div class="field">
+                <label for="trip-date">Start date</label>
+                <input id="trip-date" type="date">
+              </div>
+              <div class="field">
+                <label for="trip-duration">Trip duration</label>
+                <select id="trip-duration">
+                  <option value="one-day">One day</option>
+                  <option value="two-day">Two days (auto-grouped)</option>
+                  <option value="weekend">Weekend / 3 days (auto-grouped)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="itinerary-panel">
+              <div class="planner-header">
+                <div>
+                  <span class="eyebrow">Your itinerary</span>
+                  <h2 id="itinerary-title">0 attractions</h2>
+                </div>
+                <div class="planner-header-actions">
+                  <button class="btn btn-sm btn-outline" id="print-itinerary" type="button">
+                    <svg class="icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect width="12" height="8" x="6" y="14" rx="1"/></svg>
+                    Print
+                  </button>
+                  <button class="btn btn-sm btn-outline" id="clear-itinerary" type="button">Clear all</button>
+                </div>
+              </div>
+
+              <div class="planner-summary" id="planner-summary" hidden></div>
+              <div id="itinerary-list"></div>
+            </div>
+          </section>
+
+          <aside class="itinerary-panel browse-panel" aria-label="Browse attractions to add">
+            <h2 style="font-family:var(--serif);font-size:1.7rem;margin:0 0 12px">Add attractions</h2>
+            <div class="browse-controls">
+              <button class="btn btn-sm btn-gold" id="add-favourites-btn" type="button">Add saved favourites</button>
+              <div class="field">
+                <label class="sr-only" for="browse-search">Filter places to add</label>
+                <input id="browse-search" type="search" placeholder="Filter places...">
+              </div>
+              <div class="field">
+                <label class="sr-only" for="browse-category">Category filter</label>
+                <select id="browse-category">
+                  <option value="">All categories</option>
+                </select>
+              </div>
+            </div>
+            <div class="browse-list" id="browse-list"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/trip-planner.js"></script>
+</body>
+</html>

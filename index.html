@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discover Mysuru | Heritage, Culture &amp; Travel Guide</title>
+  <meta name="description" content="Explore Mysuru's palaces, temples, lakes, gardens, museums and heritage markets with verified photos, an interactive map and a local trip planner.">
+  <meta property="og:title" content="Discover Mysuru | Heritage, Culture &amp; Travel Guide">
+  <meta property="og:description" content="Curated guide to 15 iconic Mysuru attractions with an interactive map, saved favourites and itinerary planning.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/hero-mysore-palace.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Discover Mysuru | Heritage, Culture &amp; Travel Guide">
+  <meta name="twitter:description" content="Plan your Mysuru trip with curated destinations, interactive maps and practical visitor information.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="preload" as="image" href="assets/images/hero-mysore-palace.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header data-site-header></header>
+  <div data-search></div>
+
+  <main id="main-content">
+    <section class="hero" aria-label="Illuminated Mysore Palace">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/images/hero-mysore-palace.jpg" alt="" width="1440" height="946" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="hero-kicker">The Cultural Capital of Karnataka</span>
+        <h1>The Royal Soul of Mysuru</h1>
+        <p>Discover a city where illuminated palaces, sacred hilltop temples, tranquil lakes and century-old markets come together in one timeless journey.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="explore.html">
+            Explore Mysuru
+            <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+          </a>
+          <a class="btn btn-hero-ghost" href="map.html">
+            <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15M9 3.236v15"/></svg>
+            Open Interactive Map
+          </a>
+        </div>
+        <div class="hero-stats" aria-label="Guide highlights">
+          <div class="hero-stat">
+            <strong>15</strong>
+            <span>Curated attractions</span>
+          </div>
+          <div class="hero-stat">
+            <strong>7</strong>
+            <span>Experience categories</span>
+          </div>
+          <div class="hero-stat">
+            <strong>100%</strong>
+            <span>Local trip planner</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-location">
+        <svg class="icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+        Mysuru, Karnataka
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Curated highlights</span>
+            <h2>Featured destinations</h2>
+          </div>
+          <a class="btn btn-outline" href="explore.html">View all 15 places</a>
+        </div>
+        <div class="card-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-mint">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Browse by theme</span>
+            <h2>Explore Mysuru by feeling</h2>
+          </div>
+          <p>Move from royal interiors to quiet bird habitats, vibrant flower markets and hilltop temple views.</p>
+        </div>
+        <div class="category-grid" id="category-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="why-mysuru">
+      <div class="container why-grid">
+        <div class="why-collage">
+          <div class="why-main img-frame">
+            <img src="assets/images/lalitha-mahal-palace.jpg" alt="White Renaissance facade of Lalitha Mahal Palace in Mysuru" width="960" height="634" loading="lazy" decoding="async">
+          </div>
+          <div class="why-side">
+            <div class="img-frame">
+              <img src="assets/images/somanathapura-temple.jpg" alt="Carved Hoysala stonework at Somanathapura Temple" width="960" height="640" loading="lazy" decoding="async">
+            </div>
+            <div class="img-frame">
+              <img src="assets/images/devaraja-market.jpg" alt="Colourful produce and flower stalls in Devaraja Market" width="960" height="640" loading="lazy" decoding="async">
+            </div>
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow">A city of contrasts</span>
+          <h2 class="display-h2">Why visit Mysuru?</h2>
+          <div class="feature-list">
+            <article class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"/><path d="M5 21h14"/></svg>
+              </span>
+              <div>
+                <h3>Royal heritage</h3>
+                <p>Explore ceremonial halls, art galleries and stories of the Wodeyar capital.</p>
+              </div>
+            </article>
+            <article class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l8 5H4z"/></svg>
+              </span>
+              <div>
+                <h3>Distinctive architecture</h3>
+                <p>Experience Indo-Saracenic palaces, neo-Gothic twin spires and Hoysala stone temples.</p>
+              </div>
+            </article>
+            <article class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="18" r="4"/><path d="M12 18V2l7 4"/></svg>
+              </span>
+              <div>
+                <h3>Living culture</h3>
+                <p>Step into Devaraja Market mornings, classical traditions, festivals and regional cuisine.</p>
+              </div>
+            </article>
+            <article class="feature-item">
+              <span class="feature-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10v.2A3 3 0 0 1 8.9 16H5a3 3 0 0 1-1-5.8V10a3 3 0 0 1 6 0ZM7 16v6M13 19v3M12 19h8.3a1 1 0 0 0 .7-1.7L18 14h.3a1 1 0 0 0 .7-1.7L16 9h.2a1 1 0 0 0 .8-1.7L13 3l-1.4 1.5"/></svg>
+              </span>
+              <div>
+                <h3>Lakes and nature</h3>
+                <p>Balance monumental sightseeing with bird sanctuaries, botanical gardens and calm lakes.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="plan-banner">
+          <div>
+            <span class="eyebrow eyebrow-light">Plan with ease</span>
+            <h2>Shape your Mysuru itinerary</h2>
+            <p>Add attractions, group stops across one or more days, estimate visiting time and print or open Google Maps directions right from your browser.</p>
+          </div>
+          <a class="btn btn-gold" href="trip-planner.html">
+            Open trip planner
+            <svg class="icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Before you go</span>
+            <h2>Practical travel tips</h2>
+          </div>
+          <a class="btn btn-outline" href="travel-guide.html">Read full guide</a>
+        </div>
+        <div class="tips-grid">
+          <article class="tip-card">
+            <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18M8 14h.01M12 14h.01M16 14h.01"/></svg>
+            <h3>Plan around weekly closures</h3>
+            <p>Mysuru Zoo and Karanji Lake typically close on Tuesdays, while museums often close on Mondays. Always re-confirm official holiday schedules.</p>
+          </article>
+          <article class="tip-card">
+            <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+            <h3>Check photography policies</h3>
+            <p>Photography is prohibited inside Mysore Palace and Jaganmohan Palace galleries, and camera fees may apply at zoos, gardens and parks.</p>
+          </article>
+          <article class="tip-card">
+            <svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 16.3c2.2 0 4-1.83 4-4.05 0-1.16-.57-2.26-1.71-3.19S7.29 6.75 7 5.3c-.29 1.45-1.14 2.84-2.29 3.76S3 11.1 3 12.25c0 2.22 1.8 4.05 4 4.05z"/></svg>
+            <h3>Time outdoor visits</h3>
+            <p>October to February brings pleasant weather. Start early for Chamundi Hills, Kukkarahalli Lake and Mysuru Zoo, and save Brindavan Gardens for dusk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>
